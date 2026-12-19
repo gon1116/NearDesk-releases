@@ -29,6 +29,20 @@
 
 브라우저에서 `http://<제어할 PC의 IP>:9999/`를 열고 토큰을 입력합니다.
 
+## 업데이트·점검 스크립트 (제어할 PC, 관리자 명령 창)
+
+명령을 손으로 치지 않도록 스크립트로 받아 실행합니다.
+
+```
+cd %USERPROFILE%\Downloads
+curl.exe -fLO https://github.com/gon1116/NearDesk-releases/releases/latest/download/nd-update.bat
+curl.exe -fLO https://github.com/gon1116/NearDesk-releases/releases/latest/download/nd-check.bat
+```
+
+- `nd-update.bat`: 최신 `NearDesk.zip`을 받아 압축을 풀고 `install.bat`을 실행합니다.
+- `nd-check.bat`: 서비스·프로세스·9999 포트·네트워크·방화벽·로그·토큰을 한 번에 모아
+  화면에 보여 주고 `nd-check-result.txt`로 저장합니다. 결과에 토큰이 들어 있으니 공유에 주의하세요.
+
 ## 제거
 
 `NearDesk\uninstall.bat`을 관리자 권한으로 실행합니다.
